@@ -53,6 +53,32 @@ Users can:
 - Chat history persistence
 - User dashboard with analytics
 
+---
+
+## Screenshots
+
+### Dashboard
+
+![Dashboard](./public/screenshots/image_dashboard.png)
+
+---
+
+### Upload Notes Page
+
+![Upload Page](./public/screenshots/image_upload.png)
+
+---
+
+### Saved Notes Page
+
+![Notes Page](./public/screenshots/image_savedNotes.png)
+
+---
+
+### AI Chat Page
+
+![Chat Page](./public/screenshots/image_chat.png)
+
 ## Installation
 
 Clone the repository:
